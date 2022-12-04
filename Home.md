@@ -17,7 +17,8 @@ All themes must have the following included:
 - Custom GTK theme
 
 ## Wallpaper Packs
-- **Arcane Pack** - My Favorite Wallpapers edited for this pack.
+- **Stock Pack** - Basically contains all of the unedited stock photos that I use to get my wallpapers.
+- **[Arcane Pack](https://github.com/ArcaneLinux/ArcaneBranding/wiki/Wallpaper-Packs#arcane-pack)** - My Favorite Wallpapers edited for this pack.
 - **Country Pack** - Beautiful scenic views from various countries.
 - **Galactic Pack** - Contains various galaxy wallpapers 
 - **Abstract Pack** - This will contain various abstract art and different 
