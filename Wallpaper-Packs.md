@@ -36,12 +36,12 @@ I don't own any of these wallpapers, but I thought they might be color to includ
 ### Color Scheme Examples
 | Color Scheme | Example |
 | - | - |
-| Redwood (Red) | |
-| Autumn (Orange) | |
-| Lemon (Yellow) | |
+| Redwood (Red) | ![Arcane Wallpaper Example](https://github.com/ArcaneLinux/ArcaneBranding/blob/main/Branding/Arcane%20Banner%20-%20Red.png) |
+| Autumn (Orange) | ![Autumn Arcane Wallpaper Example](https://github.com/ArcaneLinux/ArcaneBranding/blob/main/Branding/Arcane%20Banner%20-%20Orange.png) |
+| Lemon (Yellow) | ![Lemon Arcane Wallpaper Example](https://github.com/ArcaneLinux/ArcaneBranding/blob/main/Branding/Arcane%20Banner%20-%20Yellow.png) |
 | Alpine (Green)| ![Alpine Arcane Wallpaper Example](https://github.com/ArcaneLinux/ArcaneBranding/blob/main/Branding/Arcane%20Banner%20Wallpaper.png) |
-| Denim (Blue) | |
-| Azure (Indigo) | |
-| Lilac (Violet) | |
+| Denim (Blue) | ![Denim Arcane Wallpaper Example](https://github.com/ArcaneLinux/ArcaneBranding/blob/main/Branding/Arcane%20Banner%20-%20Blue.png) |
+| Azure (Indigo) | ![Azure Arcane Wallpaper Example](https://github.com/ArcaneLinux/ArcaneBranding/blob/main/Branding/Arcane%20Banner%20-%20Indigo.png) |
+| Lilac (Violet) | ![Lilac Arcane Wallpaper Example](https://github.com/ArcaneLinux/ArcaneBranding/blob/main/Branding/Arcane%20Banner%20-%20Violet.png) |
 
 ---
